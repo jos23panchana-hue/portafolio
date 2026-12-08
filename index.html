@@ -150,6 +150,8 @@ let msTrigger;document.querySelectorAll('#makaco-sports [data-lightbox], #makaco
   }else if(/^https:\/\/www\.instagram\.com\/(?:p|reel)\/[A-Za-z0-9_-]+\/?$/.test(href)){
    provider='Instagram';
    url=href.replace(/\/?$/,'/')+'embed/';
+   // IG / 05: alternativa de inserción por shortcode; se conserva la URL original.
+   if(href==='https://www.instagram.com/reel/DXsiCdZjGUS/')url='https://www.instagram.com/p/DXsiCdZjGUS/embed/';
    button=document.createElement('button');
    button.type='button';button.className=original.className;
    button.innerHTML=original.innerHTML;
