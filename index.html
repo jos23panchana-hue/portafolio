@@ -85,6 +85,100 @@
 #makaco-news .mn-community-card .mn-img img{width:100%;height:auto;max-width:100%;object-fit:contain}
 @media(min-width:800px){#makaco-sports .ms-profiles,#makaco-news .mn-community-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:360px){#makaco-sports .ms-profile-top div{text-align:left}#makaco-news .mn-community-card strong{font-size:clamp(28px,10vw,40px)}}
+</style><style id="folio-responsive-v48">
+/* V48 / layout fluido para todos los casos */
+:root{--folio-gap:clamp(14px,2vw,24px)}
+.wrap{padding-inline:clamp(14px,5vw,80px)}
+:where(.hero-grid,.hero-bottom,.project-grid,.about-grid,.skill-row,.ms-hero-grid,.ms-intro-grid,.ms-section-heading,.ms-role,.ms-brand-grid,.ms-brand-note,.ms-total,.ms-strategy,.ms-yt-head,.ms-yt-columns,.ms-fb-insight,.ms-fb-source,.ms-ig-hero,.ms-tt-hero,.ms-av-intro,.ms-outcome-proof,.ms-outcome-final,.mn-design-feature,.mn-reference,.mn-transition,.mn-community-total,.mn-perf-hero,.mn-perf-grid,.ow-lead,.ow-ad,.ow-series-analysis,.analysis-grid)>*{min-width:0;max-width:100%}
+:where(h1,h2,h3,h4,p,figcaption,.micro,.ms-kpi,.mn-kpi,.ms-impact-card,.ms-av-foot,.ow-behance-meta){overflow-wrap:anywhere}
+:where(.ms-image,.mn-img,.ow-img,.ms-screenshot,figure,video,iframe){max-width:100%}
+:is(.nav,.navlinks,.hero-top,.ms-eyebrow,.ms-hero-foot,.ms-end .wrap,.cover-top,.cover-bottom,.ms-av-top,.ms-av-foot,.ow-series-top,.footer .top){flex-wrap:wrap;row-gap:8px}
+:is(.outline-link,.ms-av-foot a,.tt-inline-label){white-space:normal}
+.hero-grid>div:first-child,.ms-hero-grid>div:first-child,.ms-tile-core{container-type:inline-size;min-width:0}
+.hero h1{font-size:min(154px,18.4cqw);letter-spacing:-.065em;line-height:.88}
+#makaco-sports .ms-hero h1,.mn-hero h1{font-size:min(165px,20cqw);line-height:.98;letter-spacing:-.035em}
+#makaco-sports .ms-hero h1 .ms-sports-outline{max-width:100%;width:4.35em}
+.ms-tile-core{width:100%;gap:clamp(8px,2vw,14px)}
+.ms-tile-core strong,.mn-home-tile .ms-tile-core strong{font-size:min(84px,11.5cqw);flex:1 1 0;min-width:0;overflow-wrap:normal}
+.ms-tile-core img,.mn-home-tile .ms-tile-core img{flex:0 0 36%;width:36%;max-width:36%}
+.ms-hero-grid,.mn-hero .ms-hero-grid{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(18px,4vw,48px)}
+.ms-hero-logo,.mn-hero .mn-hero-logo{max-width:min(100%,410px);height:auto}
+/* Galerías: ninguna pieza de archivo ocupa dos celdas a la fuerza. */
+.ms-extra-grid,.ms-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--folio-gap);align-items:start}
+.ms-extra-grid>.ms-extra-card,.ms-gallery>.ms-work{grid-column:auto;grid-row:auto;display:flex;flex-direction:column;min-width:0;margin:0;padding:0;background:transparent;gap:0;align-items:stretch}
+.ms-extra-grid .ms-image,.ms-gallery .ms-image{width:100%;max-width:none;aspect-ratio:4/5;display:block;background:#eae9e5}
+.ms-extra-grid .ms-image img,.ms-gallery .ms-image img{width:100%;height:100%;aspect-ratio:auto;object-fit:contain;object-position:center}
+.ms-extra-grid figcaption,.ms-gallery figcaption{padding:10px 0;line-height:1.4}
+.mn-art,.ow-manual,.ms-tt-proofgrid,.mn-tt-proof{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:center;gap:var(--folio-gap)}
+.mn-art>figure,.ow-manual>figure,.ms-tt-proofgrid>figure,.mn-tt-proof>figure{flex:0 0 calc((100% - var(--folio-gap))/2);min-width:0;max-width:100%;margin:0}
+.mn-art .mn-img img,.ow-manual .ow-img img,.mn-tt-proof .mn-img img{height:auto;aspect-ratio:auto;object-fit:contain}
+.ms-tt-proofgrid img{height:auto;max-height:440px;object-fit:contain}
+.ow-grid,.ow-grid.ow-four,.mn-variants{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:var(--folio-gap)}
+.ow-grid>.ow-wide{grid-column:1/-1}
+.ow-grid .ow-img img{height:auto;object-fit:contain}
+/* Multimedia: mismas proporciones por plataforma, últimas filas centradas. */
+#ms-ig-grid,#ms-tt-grid,#ms-yt-grid,.mn-av-grid,.mn-av-grid.mn-av-ig{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:var(--folio-gap)}
+:is(#ms-ig-grid,#ms-tt-grid,.mn-av-grid)>.ms-av-card{flex:0 0 calc((100% - var(--folio-gap))/2);max-width:440px;min-width:0;container-type:inline-size}
+#ms-yt-grid>.ms-av-card{flex:0 0 calc((100% - var(--folio-gap))/2);min-width:0;max-width:100%}
+.ms-av-frame.social-embed-instagram{height:clamp(480px,calc(177.78cqw + 145px),960px);min-height:0!important;max-height:none!important;position:relative}
+.ms-av-frame.social-embed-instagram iframe{position:absolute;inset:0;width:100%;height:100%}
+#ms-yt-grid .ms-av-frame.social-embed-loaded{min-height:0;aspect-ratio:16/9;height:auto}
+.ms-av-frame.social-embed-tiktok{aspect-ratio:9/16;min-height:0;max-height:none}
+.ms-av-foot{align-items:flex-start;gap:8px}.ms-av-foot>div{min-width:0;max-width:100%}
+/* Indicadores, capturas analíticas y proyectos complementarios */
+.ms-yt-grid,.ms-tt .ms-yt-grid,.ms-ig-grid,.ms-impact-grid,.mn-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,185px),1fr));align-items:stretch;gap:clamp(8px,1.4vw,16px)}
+.ms-kpi,.ms-impact-card,.mn-kpi,.ms-panel,.mn-perf-panel{min-width:0;padding:clamp(12px,2vw,20px)}
+.ms-kpi b,.ms-impact-card strong,.mn-kpi strong{font-size:clamp(25px,3vw,44px);overflow-wrap:anywhere}
+.ms-yt-columns,.ms-fb-insight,.ms-fb-source,.mn-perf-grid,.mn-perf-proof:not(.mn-tt-proof):not(.mn-ig-proof),.ow-behance-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:var(--folio-gap)}
+.ms-ig .ms-fb-source,.mn-ig-proof{grid-template-columns:minmax(0,1fr)}
+.ms-row{min-width:0;gap:8px}.ms-row>div,.ms-highlight>div{min-width:0;overflow-wrap:anywhere}
+.ow-series-track{grid-auto-columns:calc((100% - 16px)/2);gap:16px}
+@media(min-width:1100px){
+.ms-extra-grid,.ms-gallery{grid-template-columns:repeat(4,minmax(0,1fr))}
+.mn-art>figure,.ow-manual>figure{flex-basis:calc((100% - 2 * var(--folio-gap))/3)}
+.ms-tt-proofgrid>figure,.mn-tt-proof>figure{flex-basis:calc((100% - 3 * var(--folio-gap))/4)}
+:is(#ms-ig-grid,#ms-tt-grid,.mn-av-grid.mn-av-ig)>.ms-av-card,#ms-yt-grid>.ms-av-card{flex-basis:calc((100% - 2 * var(--folio-gap))/3)}
+.mn-variants{grid-template-columns:repeat(4,minmax(0,1fr))}
+.ow-series-track{grid-auto-columns:calc((100% - 32px)/3)}
+}
+@media(max-width:900px){
+.ms-section-heading,.ms-intro-grid,.ms-yt-head,.ms-yt-columns,.ms-fb-insight,.ms-fb-source,.ms-ig-hero,.ms-tt-hero,.ms-outcome .ms-section-heading,.ms-outcome .ms-outcome-proof,.mn-perf-hero,.mn-perf-grid,.mn-design-feature,.mn-reference,.ow-case .ow-lead,.ow-ad,.project-analysis .analysis-grid{grid-template-columns:minmax(0,1fr);gap:clamp(16px,3vw,26px)}
+.ms-section h2,.ms-end h2{font-size:clamp(32px,7.4vw,70px);line-height:.98;letter-spacing:-.055em}
+.ms-ig-context-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+}
+@media(max-width:760px){
+#makaco-sports .ms-hero-grid,.mn-hero .ms-hero-grid,.hero-grid{grid-template-columns:minmax(0,1fr);gap:20px}
+.hero-grid .portrait{width:min(100%,260px);height:auto;aspect-ratio:4/5;justify-self:center}
+#makaco-sports .ms-hero h1,.mn-hero h1{font-size:min(108px,20cqw)}
+.ms-hero-logo,.mn-hero .mn-hero-logo{width:min(52%,240px);justify-self:center}
+.hero h1{font-size:min(110px,18.4cqw)}
+.ow-hero h1{font-size:clamp(34px,12vw,90px);letter-spacing:-.065em;line-height:.95}
+.project-cover{height:auto;min-height:235px;gap:24px}
+.ms-brand-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ms-palette{grid-column:1/-1;grid-template-columns:repeat(3,minmax(0,1fr))}
+.ms-yt,.mn-summary-grid{padding:clamp(10px,3vw,20px)}
+}
+@media(max-width:620px){
+:is(#ms-ig-grid,#ms-tt-grid,.mn-av-grid)>.ms-av-card,#ms-yt-grid>.ms-av-card{flex-basis:100%;max-width:440px}
+.ow-behance-grid,.mn-perf-proof:not(.mn-tt-proof):not(.mn-ig-proof),.mn-covers,.mn-type,.ms-role,.ms-brand-note,.ms-total,.ms-strategy,.ms-outcome-final,.mn-community-total,.ow-series-analysis{grid-template-columns:minmax(0,1fr);gap:16px}
+.ms-total strong,.mn-community-total strong,.mn-perf-hero strong{font-size:clamp(36px,11vw,65px);letter-spacing:-.045em}
+.ow-series-track{grid-auto-columns:88%;gap:12px}
+.ms-av-frame.social-embed-instagram{height:clamp(480px,calc(177.78cqw + 145px),960px)}
+}
+@media(max-width:480px){
+.ms-extra-grid,.ms-gallery,.ow-grid,.ow-grid.ow-four,.mn-variants{grid-template-columns:minmax(0,1fr)}
+.mn-art>figure,.ow-manual>figure,.ms-tt-proofgrid>figure,.mn-tt-proof>figure{flex-basis:100%}
+.ms-extra-grid .ms-image,.ms-gallery .ms-image{aspect-ratio:auto;background:transparent}
+.ms-extra-grid .ms-image img,.ms-gallery .ms-image img{height:auto}
+.ms-palette,.mn-color-row,.ow-palette,.mn-summary-grid{grid-template-columns:minmax(0,1fr)}
+.ms-palette>span{grid-column:auto}.ms-swatch,.mn-swatch,.ow-swatch{min-height:55px}
+.ms-brand-grid,.mn-transition{grid-template-columns:minmax(0,1fr)}.mn-transition-arrow{transform:rotate(90deg)}
+.ms-hero-foot,.ms-end .wrap{align-items:flex-start}.ms-hero-foot>a{max-width:100%}
+.ow-home .project-cover.ow-cover-v28{aspect-ratio:auto;min-height:285px;padding:24px}.ow-home .ow-cover-v28 strong{font-size:clamp(35px,11vw,54px)}
+.ow-cover-content{max-width:100%}.ow-cover-content p{max-width:78%}
+.navlinks{gap:10px}.wordmark{font-size:20px}.ms-anchor{gap:10px;line-height:1.5}
+.ms-av-foot,.ow-behance-meta{flex-wrap:wrap}.ms-av-foot h3{font-size:18px}
+}
 </style></head><body>
 <header class="hero" id="inicio"><div class="wrap"><nav aria-label="Principal" class="nav"><a class="wordmark" href="#inicio">JP.</a><div class="navlinks"><a href="#proyectos">Proyectos</a><a href="#perfil">Perfil</a><a href="#contacto">Contacto ↗</a></div><span class="micro navstatus">Portafolio / 2026</span></nav><div class="hero-top micro"><span>Comunicación / Marketing digital</span><span>01 — 04</span></div><div class="hero-grid"><h1><span><b>Joseph</b></span><span><b>Panchana.</b></span></h1><div class="portrait"><img alt="Retrato profesional proporcionado para el portafolio" data-full="assets/c7f180d271ac3e93.jpg" src="preview/c7f180d271ac3e93.webp"/><span class="portrait-tag micro">Perfil / JP</span></div></div><div class="hero-bottom"><h2>Estrategia, creatividad<br/>y producción.</h2><p>Desarrollo de marcas, contenidos y experiencias digitales desde una perspectiva multidisciplinaria.</p><a aria-label="Explorar proyectos" class="round" href="#proyectos">↓</a></div></div></header>
 <div aria-hidden="true" class="ticker"><div class="ticker-track"><span>ESTRATEGIA DIGITAL  ✳</span><span>BRANDING  ✳</span><span>SOCIAL MEDIA  ✳</span><span>PRODUCCIÓN AUDIOVISUAL  ✳</span><span>SEO &amp; ANALÍTICA  ✳</span><span>ESTRATEGIA DIGITAL  ✳</span><span>BRANDING  ✳</span><span>SOCIAL MEDIA  ✳</span><span>PRODUCCIÓN AUDIOVISUAL  ✳</span><span>SEO &amp; ANALÍTICA  ✳</span></div></div>
